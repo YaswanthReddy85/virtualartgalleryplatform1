@@ -1,0 +1,11 @@
+
+  # Virtual Art Gallery Platform
+
+  This is a code bundle for Virtual Art Gallery Platform. The original project is available at https://www.figma.com/design/n0MS1UPpFNUa3LhtJteOfN/Virtual-Art-Gallery-Platform.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
